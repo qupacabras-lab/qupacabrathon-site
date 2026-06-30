@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Qupacabrathon</title>
+    <script>
+      // GitHub Pages SPA redirect: store the full path in sessionStorage and
+      // redirect to the root so index.html loads, then the router restores it.
+      var path = window.location.pathname + window.location.search + window.location.hash
+      sessionStorage.setItem('spa_redirect', path)
+      window.location.replace('/')
+    </script>
+  </head>
+  <body></body>
+</html>
